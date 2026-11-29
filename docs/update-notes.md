@@ -81,3 +81,7 @@ WooCommerce integration tests covered a repeated import, an active promotion, ph
 ### Spreadsheet encoding compatibility · November 24, 2026
 
 Persian CSV uploads now work on PHP installations without iconv stream filters. The reader preserves characters split across chunks and recognizes Windows-1256 text after long ASCII headers. The release passed 56 CSV checks and a read-only replay of a supplier export.
+
+## 2026-11-29 — Online order allocation
+
+Inventory allocation can limit a new online order to eligible fulfilment sources. Where two branches hold the same model, a web order can use the eligible branch while the other branch retains its stock for physical sales. Cancellation continues to use the original allocation receipt.
